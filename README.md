@@ -38,7 +38,7 @@ Total: **47,998** lines of code across **238** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 68 · **Forks**: 6 · **Open issues**: 21 · **Contributors**: 3
+- **Stars**: 68 · **Forks**: 7 · **Open issues**: 21 · **Contributors**: 3
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **47,998** lines of code across **238** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 3 | 2 | 0 | 1 | 0 | 3 |
-| last60d | 2026-09-29 | 4 | 26 | 0 | 4 | 1 | 28 |
-| 90d | 2026-08-30 | 4 | 26 | 0 | 4 | 1 | 28 |
-| last180d | 2026-06-01 | 5 | 29 | 0 | 9 | 2 | 31 |
-| 360d | 2025-12-03 | 14 | 66 | 0 | 17 | 3 | 78 |
-| last720d | 2024-12-08 | 21 | 92 | 0 | 18 | 3 | 113 |
+| 30d | 2026-10-30 | 3 | 1 | 0 | 1 | 0 | 1 |
+| last60d | 2026-09-30 | 4 | 26 | 0 | 4 | 1 | 28 |
+| 90d | 2026-08-31 | 4 | 26 | 0 | 4 | 1 | 28 |
+| last180d | 2026-06-02 | 5 | 29 | 0 | 9 | 2 | 30 |
+| 360d | 2025-12-04 | 14 | 66 | 0 | 17 | 3 | 78 |
+| last720d | 2024-12-09 | 21 | 92 | 0 | 18 | 3 | 113 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for chatuino lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:18:14Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:40:31Z._
