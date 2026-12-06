@@ -48,12 +48,12 @@ Total: **47,998** lines of code across **238** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 2 | 1 | 0 | 1 | 0 | 1 |
-| last60d | 2026-10-06 | 4 | 26 | 0 | 4 | 1 | 28 |
-| 90d | 2026-09-06 | 4 | 26 | 0 | 4 | 1 | 28 |
-| last180d | 2026-06-08 | 4 | 28 | 0 | 9 | 2 | 30 |
-| 360d | 2025-12-10 | 14 | 65 | 0 | 17 | 3 | 78 |
-| last720d | 2024-12-15 | 21 | 92 | 0 | 18 | 3 | 113 |
+| 30d | 2026-11-06 | 2 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-07 | 4 | 26 | 0 | 4 | 1 | 0 |
+| 90d | 2026-09-07 | 4 | 26 | 0 | 4 | 1 | 0 |
+| last180d | 2026-06-09 | 4 | 28 | 0 | 9 | 2 | 0 |
+| 360d | 2025-12-11 | 14 | 65 | 0 | 17 | 3 | 0 |
+| last720d | 2024-12-16 | 21 | 92 | 0 | 18 | 3 | 113 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for chatuino lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:12:32Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:07:56Z._
