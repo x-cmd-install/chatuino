@@ -42,18 +42,18 @@ Total: **47,998** lines of code across **238** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 37 · **Merged PRs**: 112 · **Open PRs**: 0 · **Closed issues**: 18 · **Open issues**: 3 · **Commits**: 263
+- **Releases**: 37 · **Merged PRs**: 112 · **Open PRs**: 2 · **Closed issues**: 18 · **Open issues**: 3 · **Commits**: 263
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-12 | 4 | 24 | 0 | 4 | 1 | 28 |
-| 90d | 2026-09-12 | 4 | 26 | 0 | 4 | 1 | 28 |
-| last180d | 2026-06-14 | 4 | 28 | 0 | 9 | 1 | 30 |
-| 360d | 2025-12-16 | 14 | 65 | 0 | 17 | 3 | 77 |
-| last720d | 2024-12-21 | 21 | 92 | 0 | 18 | 3 | 113 |
+| 30d | 2026-11-12 | 0 | 0 | 2 | 0 | 0 | 0 |
+| last60d | 2026-10-13 | 4 | 24 | 2 | 4 | 1 | 28 |
+| 90d | 2026-09-13 | 4 | 26 | 2 | 4 | 1 | 28 |
+| last180d | 2026-06-15 | 4 | 28 | 2 | 9 | 1 | 30 |
+| 360d | 2025-12-17 | 14 | 64 | 2 | 17 | 3 | 77 |
+| last720d | 2024-12-22 | 21 | 92 | 2 | 18 | 3 | 113 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for chatuino lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:41:49Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:44:39Z._
