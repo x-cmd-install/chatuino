@@ -14,11 +14,11 @@ x install chatuino
 
 ## Code insight
 
-Total: **47,998** lines of code across **238** files in the top 5 languages.
+Total: **48,059** lines of code across **239** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 41,460 | 3,234 | 9,146 | 200 |
+| Go | 41,521 | 3,252 | 9,156 | 201 |
 | Json | 2,955 | 0 | 5 | 8 |
 | Tsx | 2,577 | 2 | 111 | 15 |
 | Yaml | 461 | 36 | 141 | 14 |
@@ -32,8 +32,8 @@ Total: **47,998** lines of code across **238** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.5.1` (2026-11-06)
-- **Last commit**: 2026-11-06
+- **Latest**: `v0.0.0-develop` (2026-11-06)
+- **Last commit**: 2026-12-15
 - **Assets in release**: 7
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **47,998** lines of code across **238** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 37 · **Merged PRs**: 112 · **Open PRs**: 2 · **Closed issues**: 18 · **Open issues**: 3 · **Commits**: 263
+- **Releases**: 37 · **Merged PRs**: 114 · **Open PRs**: 0 · **Closed issues**: 18 · **Open issues**: 3 · **Commits**: 265
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 0 | 2 | 0 | 0 | 0 |
-| last60d | 2026-10-15 | 4 | 24 | 2 | 4 | 1 | 20 |
-| 90d | 2026-09-15 | 4 | 26 | 2 | 4 | 1 | 28 |
-| last180d | 2026-06-17 | 4 | 28 | 2 | 9 | 1 | 30 |
-| 360d | 2025-12-19 | 14 | 64 | 2 | 17 | 3 | 77 |
-| last720d | 2024-12-24 | 21 | 92 | 2 | 18 | 3 | 113 |
+| 30d | 2026-11-15 | 1 | 2 | 0 | 0 | 0 | 2 |
+| last60d | 2026-10-16 | 4 | 26 | 0 | 4 | 1 | 22 |
+| 90d | 2026-09-16 | 4 | 28 | 0 | 4 | 1 | 30 |
+| last180d | 2026-06-18 | 4 | 30 | 0 | 9 | 1 | 32 |
+| 360d | 2025-12-20 | 14 | 66 | 0 | 17 | 3 | 79 |
+| last720d | 2024-12-25 | 21 | 94 | 0 | 18 | 3 | 115 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for chatuino lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T15:23:02Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:44:03Z._
